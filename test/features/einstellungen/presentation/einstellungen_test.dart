@@ -243,4 +243,20 @@ void main() {
       findsOneWidget,
     );
   });
+
+  testWidgets('App bewerten öffnet den Play Store, sonst den Browser (UI-10)', (
+    tester,
+  ) async {
+    final oeffner = FakeLinkOeffner();
+    await oeffnen(tester, oeffner: oeffner);
+    await tippen(tester, 'App bewerten');
+    expect(oeffner.geoeffnet, [playStoreAppUrl]);
+
+    oeffner
+      ..geoeffnet.clear()
+      ..geht = false;
+    await tippen(tester, 'App bewerten');
+    expect(oeffner.geoeffnet, [playStoreAppUrl, playStoreWebUrl]);
+    expect(find.textContaining('Kein Play Store gefunden.'), findsOneWidget);
+  });
 }
