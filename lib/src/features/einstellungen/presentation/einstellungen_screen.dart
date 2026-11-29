@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../../../core/fehler/verwaltung.dart';
+import '../../../core/links/link_oeffner.dart';
 import '../../../core/routing/router.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/theme/tokens.dart';
@@ -28,7 +29,8 @@ import 'melden_sheet.dart';
 
 /// Einstellungen, erreichbar über das Zahnrad auf jedem Tab (UI-02):
 /// offene „Das bin ich“-Anfragen (UC-03), Einladungslink (UC-06, ADM-01), Bierwarte mit Rollen (ADM-02, ADM-03),
-/// Kasse umbenennen (ADM-04) und der eigene Name (UI-09). Was nur der Admin
+/// Kasse umbenennen (ADM-04), der eigene Name (UI-09) und „App bewerten“
+/// (UI-10). Was nur der Admin
 /// darf, sehen andere nicht.
 class EinstellungenScreen extends ConsumerWidget {
   const EinstellungenScreen({super.key});
@@ -150,6 +152,11 @@ class EinstellungenScreen extends ConsumerWidget {
                         inhalt: (_) => const MeldenSheet(),
                       ),
                     ),
+                    _Kachel(
+                      text: 'App bewerten',
+                      unterzeile: 'im Play Store',
+                      onTap: () => _bewerten(context, ref),
+                    ),
                   ]),
                   const SizedBox(height: BwSpacing.space6),
                   Row(
@@ -180,6 +187,20 @@ class EinstellungenScreen extends ConsumerWidget {
             ),
           ],
         ),
+      ),
+    );
+  }
+
+  /// Öffnet die Seite der App im Play Store (UI-10). Ohne Play Store im
+  /// Browser; geht beides nicht, sagt eine Snackbar, wo es die App gibt.
+  Future<void> _bewerten(BuildContext context, WidgetRef ref) async {
+    final boten = ScaffoldMessenger.of(context);
+    final oeffner = ref.read(linkOeffnerProvider);
+    if (await oeffner.oeffnen(playStoreAppUrl)) return;
+    if (await oeffner.oeffnen(playStoreWebUrl)) return;
+    boten.showSnackBar(
+      const SnackBar(
+        content: Text('Kein Play Store gefunden. Such dort nach „Bierwart“.'),
       ),
     );
   }

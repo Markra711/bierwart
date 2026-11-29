@@ -17,6 +17,7 @@
 > - 2026-10-28, nach dem Einfrieren: AUTH-15 neu, UC-05 ergänzt – Austreten und Auflösen löschen das anonyme Konto; Name und Buchungen bleiben im Verlauf (LOG-02). Grund: Richtlinie von Google Play zur Kontolöschung (architecture.md, Vor dem Store-Release).
 > - 2026-10-28, nach dem Einfrieren: NFA-09 – zusätzlich Datenschutzerklärung und Löschseite im Web, weil Google Play beides als URL verlangt (architecture.md, offene Frage 18).
 > - 2026-10-28, nach dem Einfrieren: NFA-13 neu – Nutzungsbedingungen, Zustimmung beim Erstellen und Beitreten, „Melden“. Grund: Richtlinie von Google Play zu nutzergenerierten Inhalten (architecture.md, Vor dem Store-Release).
+> - 2026-11-29, nach dem Einfrieren: UI-10 neu – „App bewerten“ in den Einstellungen öffnet die Seite im Play Store, ohne automatisches Bewertungsfenster. Grund: Feedback aus dem geschlossenen Test.
 
 ## Vision & Abgrenzung
 
@@ -257,6 +258,7 @@ Nach dem Onboarding startet die App immer auf der Strichliste. Unten wechselt ei
 | UI-07 | die gewählte Sorte beibehalten, bis eine andere gewählt wird, auch über App-Neustarts | 1 |
 | UI-08 | Kassenwart- und Admin-Funktionen für andere Bierwarte ausblenden statt ausgrauen | 1 |
 | UI-09 | jedem Bierwart erlauben, Mitglieder umzubenennen und den eigenen Namen in den Einstellungen zu ändern, mit Prüfung auf Eindeutigkeit und Log-Eintrag | 1 |
+| UI-10 | in den Einstellungen „App bewerten“ anbieten, das die Seite der App im Play Store öffnet (ohne Play Store im Browser); nie von selbst nach einer Bewertung fragen | 1 |
 
 ## Design
 
