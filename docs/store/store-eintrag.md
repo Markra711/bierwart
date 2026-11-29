@@ -29,29 +29,38 @@ SCREENSHOTS_AKTUALISIEREN=1 flutter test test/store     # Screenshots mit Demo-D
 
 **Kurzbeschreibung** (höchstens 80 Zeichen):
 
-> Striche, Kasse und Getränkelager für eure Mannschaft. Ein Tipp, ein Strich.
+> Strichliste und Mannschaftskasse für Team und Verein. Ein Tipp, ein Strich.
 
 **Vollständige Beschreibung** (höchstens 4.000 Zeichen):
 
-> Bierwart ist die Strichliste mit Kasse für eure Mannschaft. Schluss mit dem Zettel an der Kühlschranktür: Wer was getrunken hat, was offen ist und wie viel in der Kasse liegt, steht auf jedem Handy der Bierwarte.
+> Bierwart ist die digitale Strichliste mit Mannschaftskasse für Amateurteams und Vereine. Schluss mit dem Zettel an der Kühlschranktür: Wer was getrunken hat, wer noch was offen hat und wie viel in der Kasse liegt, steht auf jedem Handy der Bierwarte.
+>
+> Gemacht für Kabine und Sportheim, ob Fußball, Handball, Hockey oder Volleyball. Überall, wo eine Getränkeliste hängt und jemand das Geld einsammelt.
 >
 > STRICHE IN EINEM TIPP
 > Sorte wählen, Namen antippen, fertig. Tippen bucht offen, Halten bucht bar. Daneben gibt es „Gäste“ für alle, die nicht im Kader stehen. Vertippt? „Rückgängig“ nimmt den Strich wieder weg.
 >
 > KADER UND OFFENE BETRÄGE
-> Jedes Mitglied hat seinen offenen Betrag. Zahlungen in beliebiger Höhe werden verrechnet, zu viel Gezahltes bleibt als Guthaben stehen. Im Mitglied-Detail steht jeder Strich und jede Zahlung.
+> Jedes Mitglied hat seinen offenen Betrag, die Schulden stehen also nicht mehr auf dem Bierdeckel. Zahlungen in beliebiger Höhe werden verrechnet, zu viel Gezahltes bleibt als Guthaben stehen. Im Mitglied-Detail steht jeder Strich und jede Zahlung.
 >
 > GETRÄNKELAGER
-> Sorten mit Preis, Bestand in Flaschen, Einkauf mit +6, +20, +24. Wenn eine Sorte leer ist, sieht man es sofort.
+> Bier, Wasser, Spezi: Sorten mit Preis und Bestand in Flaschen. Einkauf mit +6, +20, +24 für Kiste und Sixpack. Wenn eine Sorte leer ist, sieht man es sofort.
 >
-> GELD IM BLICK
-> Kasse, die Portemonnaies der Bierwarte und das Vermögen der Mannschaft. Der Kassenwart bucht Übergaben, Ein- und Auszahlungen mit Grund und den Kassensturz. Jede Buchung landet im Verlauf. Korrigiert wird nur per Gegenbuchung, gelöscht wird nichts.
+> MANNSCHAFTSKASSE IM BLICK
+> Kasse, die Portemonnaies der Bierwarte und das Vermögen der Mannschaft. Der Kassenwart bucht Übergaben, Ein- und Auszahlungen mit Grund und den Kassensturz. Jede Buchung landet im Verlauf. Korrigiert wird nur per Gegenbuchung, gelöscht wird nichts. So bleibt die Teamkasse nachvollziehbar.
 >
 > FÜR MEHRERE BIERWARTE
 > Einer erstellt die Kasse, die anderen kommen per Einladungslink dazu. Alle buchen gleichzeitig, auch ohne Netz in der Kabine. Sobald wieder Empfang da ist, gleicht die App ab.
 >
+> SO GEHT ES LOS
+> 1. Kasse erstellen und Kader und Getränke anlegen.
+> 2. Die anderen Bierwarte per Einladungslink dazuholen.
+> 3. Nach dem Training Striche machen und Zahlungen verbuchen.
+>
 > OHNE KONTO UND OHNE E-MAIL
-> Anmelden musst du dich nicht, ein Name reicht. Gespeichert werden nur Namen, Beträge und Zeitpunkte, bei Google Firebase in Deutschland. Werbung gibt es nicht.
+> Anmelden musst du dich nicht, ein Name reicht. Gespeichert werden nur Namen, Beträge und Zeitpunkte, bei Google Firebase in Deutschland. Bierwart ist kostenlos und ohne Werbung.
+
+**Suchbegriffe:** Play wertet App-Name, Kurz- und Langbeschreibung aus, ein eigenes Schlüsselwortfeld gibt es nicht. Die Begriffe stehen deshalb im Fließtext, jeweils ein- bis dreimal, nie als Liste (Play verbietet Keyword-Listen): Strichliste, Mannschaftskasse, Teamkasse, Getränkeliste, Verein, Kabine, Sportheim, Kassenwart, Getränkelager. Bei Änderungen am Text erhalten bleiben.
 
 **Versionshinweise für den geschlossenen Test** (höchstens 500 Zeichen):
 
